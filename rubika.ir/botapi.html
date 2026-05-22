@@ -1,0 +1,564 @@
+<html lang="fa" class="js-focus-visible js" data-js-focus-visible="">
+  <!--
+* PyWebCopy Engine [version 7.1]
+* Copyright 2020; Raja Tomar
+* File mirrored from [https://rubika.ir/botapi]
+* At UTC datetime: [2026-05-22 12:22:25.287359]
+--><head>
+    
+
+<script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Rubika",
+  "url": "https://rubika.com",
+  "logo": "https://rubika.com/assets/logo.png",
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "name": "Rubika TV",
+      "url": "https://tv.rubika.com"
+    },
+    {
+      "@type": "Organization",
+      "name": "Rubika VOD",
+      "url": "https://vod.rubika.com"
+    }
+  ]
+}
+
+</script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <link rel="icon" href="static/bot_api/logo.svg">
+
+    <meta name="generator" content="mkdocs-1.3.1, mkdocs-material-8.5.3">
+
+    <title>&#1576;&#1575;&#1578; &#1585;&#1608;&#1576;&#1740;&#1705;&#1575;</title>
+
+    <link rel="stylesheet" href="static/bot_api/main.7a952b86.min.css">
+
+    <link rel="stylesheet" href="static/bot_api/palette.cbb835fc.min.css">
+
+    <link rel="preconnect" href="../fonts.gstatic.com/2229340591">
+    <link rel="stylesheet" href="static/bot_api/css.bin">
+    <style>
+      :root {
+        --md-text-font: "B Nazanin";
+        --md-code-font: "Roboto Mono";
+      }
+    </style>
+
+    <link rel="stylesheet" href="static/bot_api/termynal.css">
+    <link rel="stylesheet" href="static/bot_api/custom.css">
+    <script>
+      (__md_scope = new URL(./location.html)),
+        (__md_hash = (e) =>
+          [...e].reduce((e, _) => (e << 5) - e + _.charCodeAt(0), 0)),
+        (__md_get = (e, _ = localStorage, t = __md_scope) =>
+          JSON.parse(_.getItem(t.pathname + "." + e))),
+        (__md_set = (e, _, t = localStorage, a = __md_scope) => {
+          try {
+            t.setItem(a.pathname + "." + e, JSON.stringify(_));
+          } catch (e) {}
+        });
+    </script>
+    <link rel="stylesheet" href="static/bot_api/style.css">
+  </head>
+
+  <body dir="rtl" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="amber">
+    <script>
+      var palette = __md_get("__palette");
+      if (palette && "object" == typeof palette.color)
+        for (var key of Object.keys(palette.color))
+          document.body.setAttribute(
+            "data-md-color-" + key,
+            palette.color[key]
+          );
+    </script>
+
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      <a href="https://rubika.ir/botapi#_1" class="md-skip"> &#1662;&#1585;&#1588; &#1576;&#1607; &#1605;&#1581;&#1578;&#1608;&#1740;&#1575;&#1578; </a>
+    </div>
+    <div data-md-component="announce"></div>
+
+    <header class="md-header md-header--shadow" data-md-component="header">
+      <nav class="md-header__inner md-grid" aria-label="Header">
+        <a href="https://rubika.ir/botapi" title="Rubika Bot Father" class="md-header__button md-logo" aria-label="Rubika Bot Father" data-md-component="logo">
+          <img src="static/bot_api/logo.svg" alt="logo">
+        </a>
+        <label class="md-header__button md-icon" for="__drawer">
+          <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24">
+            <path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path>
+          </svg>
+        </label>
+        <div class="md-header__title" data-md-component="header-title">
+          <div class="md-header__ellipsis">
+            <div class="md-header__topic">
+              <span class="md-ellipsis"> &#1576;&#1575;&#1578; &#1585;&#1608;&#1576;&#1740;&#1705;&#1575; </span>
+            </div>
+            <div class="md-header__topic" data-md-component="header-topic">
+              <span class="md-ellipsis"> &#1605;&#1593;&#1585;&#1601;&#1740; </span>
+            </div>
+          </div>
+        </div>
+
+        <form class="md-header__option" data-md-component="palette">
+          <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="amber" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
+
+          <label class="md-header__button md-icon toggle-icon" title="Switch to dark mode" for="__palette_2">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M12 2V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M12 21V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M22 12L21 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M3 12L2 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M19.0708 4.92969L18.678 5.32252" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M5.32178 18.6777L4.92894 19.0706" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M19.0708 19.0703L18.678 18.6775" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path d="M5.32178 5.32227L4.92894 4.92943" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </label>
+
+          <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="purple" data-md-color-accent="amber" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_2">
+
+          <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M19.9001 2.30719C19.7392 1.8976 19.1616 1.8976 19.0007 2.30719L18.5703 3.40247C18.5212 3.52752 18.4226 3.62651 18.298 3.67583L17.2067 4.1078C16.7986 4.26934 16.7986 4.849 17.2067 5.01054L18.298 5.44252C18.4226 5.49184 18.5212 5.59082 18.5703 5.71587L19.0007 6.81115C19.1616 7.22074 19.7392 7.22074 19.9001 6.81116L20.3305 5.71587C20.3796 5.59082 20.4782 5.49184 20.6028 5.44252L21.6941 5.01054C22.1022 4.849 22.1022 4.26934 21.6941 4.1078L20.6028 3.67583C20.4782 3.62651 20.3796 3.52752 20.3305 3.40247L19.9001 2.30719Z" stroke="currentColor"></path>
+              <path d="M16.0328 8.12967C15.8718 7.72009 15.2943 7.72009 15.1333 8.12967L14.9764 8.52902C14.9273 8.65407 14.8287 8.75305 14.7041 8.80237L14.3062 8.95987C13.8981 9.12141 13.8981 9.70107 14.3062 9.86261L14.7041 10.0201C14.8287 10.0694 14.9273 10.1684 14.9764 10.2935L15.1333 10.6928C15.2943 11.1024 15.8718 11.1024 16.0328 10.6928L16.1897 10.2935C16.2388 10.1684 16.3374 10.0694 16.462 10.0201L16.8599 9.86261C17.268 9.70107 17.268 9.12141 16.8599 8.95987L16.462 8.80237C16.3374 8.75305 16.2388 8.65407 16.1897 8.52902L16.0328 8.12967Z" stroke="currentColor"></path>
+              <path d="M21.0672 11.8568L20.4253 11.469L21.0672 11.8568ZM12.1432 2.93276L11.7553 2.29085V2.29085L12.1432 2.93276ZM21.25 12C21.25 17.1086 17.1086 21.25 12 21.25V22.75C17.9371 22.75 22.75 17.9371 22.75 12H21.25ZM12 21.25C6.89137 21.25 2.75 17.1086 2.75 12H1.25C1.25 17.9371 6.06294 22.75 12 22.75V21.25ZM2.75 12C2.75 6.89137 6.89137 2.75 12 2.75V1.25C6.06294 1.25 1.25 6.06294 1.25 12H2.75ZM15.5 14.25C12.3244 14.25 9.75 11.6756 9.75 8.5H8.25C8.25 12.5041 11.4959 15.75 15.5 15.75V14.25ZM20.4253 11.469C19.4172 13.1373 17.5882 14.25 15.5 14.25V15.75C18.1349 15.75 20.4407 14.3439 21.7092 12.2447L20.4253 11.469ZM9.75 8.5C9.75 6.41182 10.8627 4.5828 12.531 3.57467L11.7553 2.29085C9.65609 3.5593 8.25 5.86509 8.25 8.5H9.75ZM12 2.75C11.9115 2.75 11.8077 2.71008 11.7324 2.63168C11.6686 2.56527 11.6538 2.50244 11.6503 2.47703C11.6461 2.44587 11.6482 2.35557 11.7553 2.29085L12.531 3.57467C13.0342 3.27065 13.196 2.71398 13.1368 2.27627C13.0754 1.82126 12.7166 1.25 12 1.25V2.75ZM21.7092 12.2447C21.6444 12.3518 21.5541 12.3539 21.523 12.3497C21.4976 12.3462 21.4347 12.3314 21.3683 12.2676C21.2899 12.1923 21.25 12.0885 21.25 12H22.75C22.75 11.2834 22.1787 10.9246 21.7237 10.8632C21.286 10.804 20.7293 10.9658 20.4253 11.469L21.7092 12.2447Z" fill="currentColor"></path>
+            </svg>
+          </label>
+        </form>
+      </nav>
+    </header>
+
+    <div class="md-container" data-md-component="container">
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" style="">
+            <div class="md-sidebar__scrollwrap" style="">
+              <div class="md-sidebar__inner">
+                <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+                  <label class="md-nav__title" for="__drawer">
+                    <a href="https://rubika.ir/botapi" title="Rubika Bot Father" class="md-nav__button md-logo" aria-label="Rubika Bot Father" data-md-component="logo">
+                      <img src="Rubika_Bot_Father_files/logo.svg.html" alt="logo">
+                    </a>
+                    &#1576;&#1575;&#1578; &#1585;&#1608;&#1576;&#1740;&#1705;&#1575;
+                  </label>
+
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item md-nav__item--active">
+                      <input class="md-nav__toggle md-toggle" data-md-toggle="toc" type="checkbox" id="__toc">
+
+                      <label class="md-nav__link md-nav__link--active" for="__toc">
+                        &#1605;&#1593;&#1585;&#1601;&#1740;
+                        <span class="md-nav__icon md-icon"></span>
+                      </label>
+
+                      <a href="https://rubika.ir/botapi" class="md-nav__link md-nav__link--active">
+                        &#1605;&#1593;&#1585;&#1601;&#1740;
+                      </a>
+
+                      <nav class="md-nav md-nav--secondary" aria-label="&#1601;&#1607;&#1585;&#1587;&#1578; &#1605;&#1608;&#1590;&#1608;&#1593;&#1575;&#1578;">
+                        <label class="md-nav__title" for="__toc">
+                          <span class="md-nav__icon md-icon"></span>
+                          &#1601;&#1607;&#1585;&#1587;&#1578; &#1605;&#1608;&#1590;&#1608;&#1593;&#1575;&#1578;
+                        </label>
+                        <ul class="md-nav__list" data-md-component="toc">
+                          <li class="md-nav__item">
+                            <a href="https://rubika.ir/botapi#_1" class="md-nav__link">
+                              &#1605;&#1585;&#1575;&#1581;&#1604; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607;
+                            </a>
+                          </li>
+
+                          <li class="md-nav__item">
+                            <a href="https://rubika.ir/botapi#_2" class="md-nav__link"> &#1578;&#1608;&#1590;&#1740;&#1581;&#1575;&#1578; </a>
+
+                            <nav class="md-nav" aria-label="&#1578;&#1608;&#1590;&#1740;&#1581;&#1575;&#1578;">
+                              <ul class="md-nav__list">
+                                <li class="md-nav__item">
+                                  <a href="https://rubika.ir/botapi#receiveupdate" class="md-nav__link">
+                                    receiveUpdate
+                                  </a>
+                                </li>
+
+                                <li class="md-nav__item">
+                                  <a href="https://rubika.ir/botapi#receiveinlinemessage" class="md-nav__link">
+                                    receiveInlineMessage
+                                  </a>
+                                </li>
+                              </ul>
+                            </nav>
+                          </li>
+                        </ul>
+                      </nav>
+                    </li>
+
+                    <li class="md-nav__item">
+                      <a href="https://rubika.ir/botapi/methods" class="md-nav__link">
+                        &#1605;&#1578;&#1583; &#1607;&#1575;
+                      </a>
+                    </li>
+
+                    <li class="md-nav__item">
+                      <a href="https://rubika.ir/botapi/models" class="md-nav__link">
+                        &#1605;&#1583;&#1604; &#1607;&#1575;
+                      </a>
+                    </li>
+                    <li class="md-nav__item">
+                      <a href="https://rubika.ir/botapi/group-channel" class="md-nav__link">
+                        &#1711;&#1585;&#1608;&#1607; &#1607;&#1575; &#1608; &#1705;&#1575;&#1606;&#1575;&#1604; &#1607;&#1575;
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+
+          <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" style="top: 60px">
+            <div class="md-sidebar__scrollwrap" style="height: 756px">
+              <div class="md-sidebar__inner">
+                <nav class="md-nav md-nav--secondary" aria-label="&#1601;&#1607;&#1585;&#1587;&#1578; &#1605;&#1608;&#1590;&#1608;&#1593;&#1575;&#1578;">
+                  <label class="md-nav__title" for="__toc">
+                    <span class="md-nav__icon md-icon"></span>
+                    &#1601;&#1607;&#1585;&#1587;&#1578; &#1605;&#1608;&#1590;&#1608;&#1593;&#1575;&#1578;
+                  </label>
+                  <ul class="md-nav__list" data-md-component="toc">
+                    <li class="md-nav__item">
+                      <a href="https://rubika.ir/botapi#_1" class="md-nav__link"> &#1605;&#1585;&#1575;&#1581;&#1604; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; </a>
+                    </li>
+
+                    <li class="md-nav__item">
+                      <a href="https://rubika.ir/botapi#_2" class="md-nav__link"> &#1578;&#1608;&#1590;&#1740;&#1581;&#1575;&#1578; </a>
+
+                      <nav class="md-nav" aria-label="&#1578;&#1608;&#1590;&#1740;&#1581;&#1575;&#1578;">
+                        <ul class="md-nav__list">
+                          <li class="md-nav__item">
+                            <a href="https://rubika.ir/botapi#receiveupdate" class="md-nav__link">
+                              receiveUpdate
+                            </a>
+                          </li>
+
+                          <li class="md-nav__item">
+                            <a href="https://rubika.ir/botapi#receiveinlinemessage" class="md-nav__link">
+                              receiveInlineMessage
+                            </a>
+                          </li>
+                        </ul>
+                      </nav>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+
+          <div class="md-content" data-md-component="content">
+            <article class="md-content__inner md-typeset">
+              <h1>&#1605;&#1593;&#1585;&#1601;&#1740;</h1>
+
+              <p>
+         &#1585;&#1608;&#1576;&#1740;&#1705;&#1575; &#1605;&#1580;&#1605;&#1608;&#1593;&#1607;&#8204;&#1575;&#1740; &#1575;&#1586; API&#1607;&#1575; &#1585;&#1575; &#1583;&#1585; &#1575;&#1582;&#1578;&#1740;&#1575;&#1585; &#1578;&#1608;&#1587;&#1593;&#1607;&#8204;&#1583;&#1607;&#1606;&#1583;&#1711;&#1575;&#1606; &#1602;&#1585;&#1575;&#1585; &#1605;&#1740;&#8204;&#1583;&#1607;&#1583; &#1705;&#1607; &#1576;&#1575; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; &#1570;&#1606;&#8204;&#1607;&#1575; &#1605;&#1740;&#8204;&#1578;&#1608;&#1575;&#1606; &#1576;&#1575;&#1578; &#1575;&#1740;&#1580;&#1575;&#1583; &#1608; &#1605;&#1583;&#1740;&#1585;&#1740;&#1578; &#1705;&#1585;&#1583;. &#1576;&#1585;&#1575;&#1740; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; &#1575;&#1740;&#1606; API&#1607;&#1575;&#1548; &#1605;&#1585;&#1575;&#1581;&#1604; &#1586;&#1740;&#1585; &#1585;&#1575; &#1583;&#1606;&#1576;&#1575;&#1604; &#1705;&#1606;&#1740;&#1583;.
+              </p>
+              <h2 id="_1">
+                &#1605;&#1585;&#1575;&#1581;&#1604; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607;<a class="headerlink" href="https://rubika.ir/botapi#_1" title="Permanent link">&#182;</a>
+              </h2>
+              <ul>
+                <li>&#1777;.
+&#1576;&#1575; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; BotFather &#1576;&#1607; &#1570;&#1583;&#1585;&#1587; <a href="https://rubika.ir/BotFather">BotFather@</a> &#1583;&#1585; &#1585;&#1608;&#1576;&#1740;&#1705;&#1575;&#1548; &#1740;&#1705; &#1576;&#1575;&#1578; &#1575;&#1740;&#1580;&#1575;&#1583; &#1705;&#1606;&#1740;&#1583;.
+
+           
+                </li>
+                <li>&#1778;.
+&#1578;&#1608;&#1705;&#1606; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578;&#1740; &#1585;&#1575; &#1584;&#1582;&#1740;&#1585;&#1607; &#1705;&#1585;&#1583;&#1607; &#1608; &#1583;&#1585; &#1605;&#1585;&#1575;&#1581;&#1604; &#1576;&#1593;&#1583;&#1740; &#1575;&#1586; &#1570;&#1606; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1705;&#1606;&#1740;&#1583;.                </li>
+                <li>&#1779;.
+                   
+&#1576;&#1575; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; &#1578;&#1608;&#1705;&#1606; &#1605;&#1585;&#1581;&#1604;&#1607;&#8204;&#1740; &#1602;&#1576;&#1604; &#1608; <a href="https://rubika.ir/botapi/methods">&#1605;&#1578;&#1583;</a> &#1605;&#1608;&#1585;&#1583; &#1606;&#1592;&#1585;&#1548; &#1740;&#1705; <code>URL</code> &#1576;&#1575; &#1602;&#1575;&#1604;&#1576; &#1586;&#1740;&#1585; &#1575;&#1740;&#1580;&#1575;&#1583; &#1705;&#1585;&#1583;&#1607; &#1608; &#1583;&#1585;&#1582;&#1608;&#1575;&#1587;&#1578; &#1582;&#1608;&#1583; &#1585;&#1575; &#1576;&#1575; &#1605;&#1578;&#1583; <code>POST</code> &#1575;&#1585;&#1587;&#1575;&#1604; &#1705;&#1606;&#1740;&#1583;.
+                </li>
+              </ul>
+              <div class="highlight">
+                <pre id="__code_1"><span></span><button class="md-clipboard md-icon" title="&#1705;&#1662;&#1740; &#1705;&#1585;&#1583;&#1606;" data-clipboard-target="#__code_1 &gt; code"></button><code><span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">botapi</span><span class="o">.</span><span class="n">rubika</span><span class="o">.</span><span class="n">ir</span><span class="o">/</span><span class="n">v3</span><span class="o">/</span><span class="p">{</span><span class="n">token</span><span class="p">}</span><span class="o">/</span><span class="p">{</span><span class="n">method</span><span class="p">}</span>
+</code></pre>
+              </div>
+              <h2 id="_2">
+                &#1578;&#1608;&#1590;&#1740;&#1581;&#1575;&#1578;<a class="headerlink" href="https://rubika.ir/botapi#_2" title="Permanent link">&#182;</a>
+              </h2>
+              <p>
+                &#1662;&#1587; &#1575;&#1586; &#1587;&#1575;&#1582;&#1578; &#1576;&#1575;&#1578; &#1583;&#1585; BotFather&#1548; &#1576;&#1585;&#1575;&#1740; &#1575;&#1740;&#1606;&#1705;&#1607; &#1576;&#1575;&#1578; &#1588;&#1605;&#1575; &#1575;&#1586; &#1575;&#1602;&#1583;&#1575;&#1605;&#1575;&#1578; &#1705;&#1575;&#1585;&#1576;&#1585;&#1575;&#1606; (&#1575;&#1585;&#1587;&#1575;&#1604; &#1662;&#1740;&#1575;&#1605;&#1548; &#1705;&#1604;&#1740;&#1705; &#1585;&#1608;&#1740; &#1583;&#1705;&#1605;&#1607;&#8204;&#1607;&#1575; &#1608; &#8230;) &#1605;&#1591;&#1604;&#1593; &#1588;&#1608;&#1583;&#1548; &#1583;&#1608; &#1585;&#1608;&#1588; &#1575;&#1589;&#1604;&#1740; &#1608;&#1580;&#1608;&#1583; &#1583;&#1575;&#1585;&#1583;:
+
+              </p>
+              <p>
+                </p><p>
+                  </p><div style="direction: rtl; display: flex; flex-direction: row;">
+                    <div>
+                 <b>&#1585;&#1608;&#1588; &#1777;:</b>  &#1601;&#1585;&#1575;&#1582;&#1608;&#1575;&#1606;&#1740; &#1605;&#1578;&#1583; <a href="https://rubika.ir/botapi/methods#_7">getUpdates</a>   
+                    </div>
+                   <div style="margin: 0 10px;">
+                      (Long Polling)  
+                   </div> 
+                  </div>
+                
+
+                <div>
+                  &#1583;&#1585; &#1575;&#1740;&#1606; &#1585;&#1608;&#1588;&#1548; &#1576;&#1575;&#1578; &#1588;&#1605;&#1575; &#1576;&#1607;&#8204;&#1589;&#1608;&#1585;&#1578; &#1583;&#1608;&#1585;&#1607;&#8204;&#1575;&#1740; &#1575;&#1586; &#1587;&#1585;&#1608;&#1585; &#1585;&#1608;&#1576;&#1740;&#1705;&#1575; &#1576;&#1585;&#1585;&#1587;&#1740; &#1605;&#1740;&#8204;&#1705;&#1606;&#1583; &#1705;&#1607; &#1570;&#1740;&#1575; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583; &#1740;&#1575; &#1662;&#1740;&#1575;&#1605; &#1580;&#1583;&#1740;&#1583;&#1740; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1588;&#1583;&#1607; &#1575;&#1587;&#1578; &#1740;&#1575; &#1582;&#1740;&#1585;.
+                </div>
+                <div>
+&#1576;&#1585;&#1575;&#1740; &#1662;&#1740;&#1575;&#1583;&#1607;&#8204;&#1587;&#1575;&#1586;&#1740;&#1548; &#1576;&#1575;&#1740;&#1583; &#1583;&#1585; &#1576;&#1575;&#1586;&#1607;&#8204;&#1607;&#1575;&#1740; &#1586;&#1605;&#1575;&#1606;&#1740; &#1605;&#1588;&#1582;&#1589; (&#1576;&#1585;&#1575;&#1740; &#1605;&#1579;&#1575;&#1604; &#1607;&#1585; &#1781; &#1579;&#1575;&#1606;&#1740;&#1607;) &#1608; &#1576;&#1575; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; &#1605;&#1602;&#1583;&#1575;&#1585; <code>start_id</code> &#1705;&#1607; &#1575;&#1586; &#1601;&#1585;&#1575;&#1582;&#1608;&#1575;&#1606;&#1740; &#1602;&#1576;&#1604;&#1740; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1705;&#1585;&#1583;&#1607;&#8204;&#1575;&#1740;&#1583;&#1548; &#1605;&#1578;&#1583; <code><a href="https://rubika.ir/botapi/methods#_7">getUpdates</a></code> &#1585;&#1575; &#1589;&#1583;&#1575; &#1576;&#1586;&#1606;&#1740;&#1583;.</div>
+                <div>
+&#1583;&#1585; &#1575;&#1740;&#1606; &#1585;&#1608;&#1588; &#1605;&#1605;&#1705;&#1606; &#1575;&#1587;&#1578; &#1575;&#1586; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575; &#1576;&#1575; &#1578;&#1571;&#1582;&#1740;&#1585; &#1605;&#1591;&#1604;&#1593; &#1588;&#1608;&#1740;&#1583;&#1548; &#1586;&#1740;&#1585;&#1575; &#1578;&#1575; &#1586;&#1605;&#1575;&#1606;&#1740; &#1705;&#1607; &#1583;&#1585;&#1582;&#1608;&#1575;&#1587;&#1578; &#1580;&#1583;&#1740;&#1583;&#1740; &#1575;&#1585;&#1587;&#1575;&#1604; &#1606;&#1705;&#1606;&#1740;&#1583;&#1548; &#1662;&#1740;&#1575;&#1605;&#8204;&#1607;&#1575; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1606;&#1605;&#1740;&#8204;&#1588;&#1608;&#1606;&#1583; &#1608; &#1576;&#1607; &#1607;&#1605;&#1575;&#1606; &#1605;&#1740;&#1586;&#1575;&#1606; &#1606;&#1740;&#1586; &#1662;&#1575;&#1587;&#1582; &#1576;&#1575;&#1578; &#1576;&#1607; &#1705;&#1575;&#1585;&#1576;&#1585; &#1576;&#1575; &#1578;&#1571;&#1582;&#1740;&#1585; &#1607;&#1605;&#1585;&#1575;&#1607; &#1582;&#1608;&#1575;&#1607;&#1583; &#1576;&#1608;&#1583;.                </div>
+              
+              <p></p>
+              <p>
+                </p><p>
+                  </p><div style="direction: rtl; display: flex; flex-direction: row;">
+                    <div>
+                      <b>&#1585;&#1608;&#1588; &#1778;:</b> &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1575;&#1591;&#1604;&#1575;&#1593;&#1575;&#1578; &#1575;&#1586; &#1591;&#1585;&#1740;&#1602; &#1578;&#1593;&#1585;&#1740;&#1601;  Endpoint
+                    </div>
+                   <div style="margin: 0 10px;">
+                      (Webhook)  
+                   </div> 
+                  </div>
+                
+
+                <div>
+            &#1583;&#1585; &#1575;&#1740;&#1606; &#1585;&#1608;&#1588;&#1548; &#1576;&#1575; &#1578;&#1606;&#1592;&#1740;&#1605; &#1740;&#1705; <code>Endpoint</code> &#1585;&#1608;&#1740; &#1587;&#1585;&#1608;&#1585; &#1582;&#1608;&#1583;&#1548; &#1576;&#1607;&#8204;&#1605;&#1581;&#1590; &#1608;&#1602;&#1608;&#1593; &#1607;&#1585; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583; &#1605;&#1585;&#1578;&#1576;&#1591; &#1576;&#1575; &#1576;&#1575;&#1578; (&#1605;&#1575;&#1606;&#1606;&#1583; &#1575;&#1585;&#1587;&#1575;&#1604; &#1662;&#1740;&#1575;&#1605; &#1740;&#1575; &#1705;&#1604;&#1740;&#1705; &#1585;&#1608;&#1740; &#1583;&#1705;&#1605;&#1607;)&#1548; &#1585;&#1608;&#1576;&#1740;&#1705;&#1575; &#1575;&#1591;&#1604;&#1575;&#1593;&#1575;&#1578; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583; &#1585;&#1575; &#1576;&#1607; &#1570;&#1583;&#1585;&#1587;&#1740; &#1705;&#1607; &#1605;&#1588;&#1582;&#1589; &#1705;&#1585;&#1583;&#1607;&#8204;&#1575;&#1740;&#1583; &#1575;&#1585;&#1587;&#1575;&#1604; &#1605;&#1740;&#8204;&#1705;&#1606;&#1583;. 
+                </div>
+                <div>
+
+                  &#1576;&#1585;&#1575;&#1740; &#1601;&#1593;&#1575;&#1604;&#8204;&#1587;&#1575;&#1586;&#1740; &#1575;&#1740;&#1606; &#1585;&#1608;&#1588;&#1548; &#1576;&#1575; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; &#1605;&#1578;&#1583;&#1740; &#1605;&#1575;&#1606;&#1606;&#1583; <code><a href="https://rubika.ir/botapi/methods#url-endpoint">updateBotEndpoint</a></code>&#1548; &#1570;&#1583;&#1585;&#1587; &#1587;&#1585;&#1608;&#1585; &#1582;&#1608;&#1583; &#1585;&#1575; &#1576;&#1607; &#1662;&#1604;&#1578;&#1601;&#1585;&#1605; &#1605;&#1593;&#1585;&#1601;&#1740; &#1605;&#1740;&#8204;&#1705;&#1606;&#1740;&#1583;. &#1662;&#1587; &#1575;&#1586; &#1578;&#1606;&#1592;&#1740;&#1605; <code>Endpoint</code>&#1548; &#1583;&#1585; &#1607;&#1585; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1548; &#1607;&#1585; &#1586;&#1605;&#1575;&#1606; &#1705;&#1575;&#1585;&#1576;&#1585; &#1662;&#1740;&#1575;&#1605;&#1740; &#1575;&#1585;&#1587;&#1575;&#1604; &#1705;&#1606;&#1583;&#1548; &#1662;&#1604;&#1578;&#1601;&#1585;&#1605; &#1740;&#1705; &#1583;&#1585;&#1582;&#1608;&#1575;&#1587;&#1578; <code>POST</code> &#1588;&#1575;&#1605;&#1604; &#1575;&#1591;&#1604;&#1575;&#1593;&#1575;&#1578; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583; &#1585;&#1575; (&#1576;&#1585; &#1575;&#1587;&#1575;&#1587; &#1606;&#1608;&#1593; &#1570;&#1606;) &#1583;&#1585; &#1602;&#1575;&#1604;&#1576;&#8204;&#1607;&#1575;&#1740;&#1740; &#1605;&#1575;&#1606;&#1606;&#1583; <code>Update</code>&#1548; <code>InlineMessage</code> &#1608; &#8230; &#1576;&#1607; <code>Endpoint</code> &#1588;&#1605;&#1575; &#1575;&#1585;&#1587;&#1575;&#1604; &#1582;&#1608;&#1575;&#1607;&#1583; &#1705;&#1585;&#1583;.
+
+  </div>
+         
+                <div>
+<p>
+  <b>&#1578;&#1608;&#1580;&#1607;: </b>
+  </p><div>
+&#1575;&#1740;&#1606; &#1585;&#1608;&#1588; &#1606;&#1740;&#1575;&#1586;&#1605;&#1606;&#1583; &#1740;&#1705; &#1587;&#1585;&#1608;&#1585; &#1576;&#1575; &#1583;&#1575;&#1605;&#1606;&#1607; &#1593;&#1605;&#1608;&#1605;&#1740; &#1608; &#1662;&#1588;&#1578;&#1740;&#1576;&#1575;&#1606;&#1740; &#1575;&#1586; <code>SSL (HTTPS)</code> &#1575;&#1587;&#1578;&#1548; &#1586;&#1740;&#1585;&#1575; &#1662;&#1604;&#1578;&#1601;&#1585;&#1605; &#1578;&#1606;&#1607;&#1575; &#1576;&#1607; &#1570;&#1583;&#1585;&#1587;&#8204;&#1607;&#1575;&#1740; &#1575;&#1605;&#1606; &#1605;&#1578;&#1589;&#1604; &#1605;&#1740;&#8204;&#1588;&#1608;&#1583;.                </div>
+<div>
+  &#1583;&#1585; &#1589;&#1608;&#1585;&#1578; &#1576;&#1585;&#1608;&#1586; &#1582;&#1591;&#1575; &#1740;&#1575; &#1593;&#1583;&#1605; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1662;&#1575;&#1587;&#1582; &#1605;&#1593;&#1578;&#1576;&#1585; &#1575;&#1586; <code>Endpoint</code>&#1548; &#1575;&#1605;&#1705;&#1575;&#1606; &#1578;&#1608;&#1602;&#1601; &#1605;&#1608;&#1602;&#1578; &#1575;&#1585;&#1587;&#1575;&#1604; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575; &#1578;&#1608;&#1587;&#1591; &#1662;&#1604;&#1578;&#1601;&#1585;&#1605; &#1608;&#1580;&#1608;&#1583; &#1583;&#1575;&#1585;&#1583;.
+</div>  
+
+              
+                         <p><br></p>
+
+              <div>
+                       <div>
+              &#1576;&#1585;&#1575;&#1740; &#1575;&#1606;&#1608;&#1575;&#1593; &#1605;&#1582;&#1578;&#1604;&#1601; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575;&#1548; &#1604;&#1575;&#1586;&#1605; &#1575;&#1587;&#1578; <code>Endpoint</code>&#1607;&#1575;&#1740; &#1605;&#1580;&#1586;&#1575;&#1740;&#1740; &#1578;&#1593;&#1585;&#1740;&#1601; &#1588;&#1608;&#1583; &#1705;&#1607; &#1605;&#1607;&#1605;&#8204;&#1578;&#1585;&#1740;&#1606; &#1570;&#1606;&#8204;&#1607;&#1575; &#1583;&#1585; &#1575;&#1583;&#1575;&#1605;&#1607; &#1605;&#1593;&#1585;&#1601;&#1740; &#1588;&#1583;&#1607;&#8204;&#1575;&#1606;&#1583;.
+                </div>
+              </div>
+              <!-- <ul>
+                <li>
+                  <code>receiveUpdate</code>&#1570;&#1583;&#1585;&#1587; &#1605;&#1588;&#1582;&#1589; &#1588;&#1583;&#1607; &#1583;&#1585; &#1575;&#1740;&#1606; &#1662;&#1575;&#1585;&#1575;&#1605;&#1578;&#1585;&#1548;
+                  &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575;&#1740; &#1605;&#1585;&#1576;&#1608;&#1591; &#1576;&#1607; receiveUpdate &#1585;&#1575; &#1575;&#1585;&#1587;&#1575;&#1604; &#1605;&#1740; &#1705;&#1606;&#1583;.
+                </li>
+                <li>
+                  <code>receiveInlineMessage</code>&#1570;&#1583;&#1585;&#1587; &#1605;&#1588;&#1582;&#1589; &#1588;&#1583;&#1607; &#1583;&#1585; &#1575;&#1740;&#1606; &#1662;&#1575;&#1585;&#1575;&#1605;&#1578;&#1585;&#1548;
+                  &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575;&#1740; &#1605;&#1585;&#1576;&#1608;&#1591; &#1576;&#1607; receiveInlineMessage &#1585;&#1575; &#1575;&#1585;&#1587;&#1575;&#1604; &#1605;&#1740; &#1705;&#1606;&#1583;.
+                </li>
+              </ul> -->
+              <h3 id="receiveupdate">
+                <u>receiveUpdate</u><a class="headerlink" href="https://rubika.ir/botapi#receiveupdate" title="Permanent link">&#182;</a>
+              </h3>
+              <p>
+&#1607;&#1585; &#1586;&#1605;&#1575;&#1606; &#1705;&#1575;&#1585;&#1576;&#1585; &#1662;&#1740;&#1575;&#1605;&#1740; &#1575;&#1585;&#1587;&#1575;&#1604; &#1705;&#1606;&#1583; &#1740;&#1575; &#1583;&#1705;&#1605;&#1607;&#8204;&#1607;&#1575;&#1740; <code>ChatKeypad</code> (&#1583;&#1705;&#1605;&#1607;&#8204;&#1607;&#1575;&#1740; &#1662;&#1575;&#1740;&#1740;&#1606; &#1589;&#1601;&#1581;&#1607; &#1670;&#1578;) &#1585;&#1575; &#1604;&#1605;&#1587; &#1705;&#1606;&#1583;&#1548; &#1588;&#1605;&#1575; &#1740;&#1705; &#1583;&#1585;&#1582;&#1608;&#1575;&#1587;&#1578; <code>POST</code> &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1605;&#1740;&#8204;&#1705;&#1606;&#1740;&#1583; &#1705;&#1607; &#1576;&#1583;&#1606;&#1607; &#1570;&#1606; &#1588;&#1575;&#1605;&#1604; &#1588;&#1740;&#1569; <code><a href="https://rubika.ir/botapi/models#update">Update</a></code>  &#1575;&#1587;&#1578;.
+              </p>
+              <p>
+                <br>
+                <i>&#1606;&#1605;&#1608;&#1606;&#1607; body :</i>
+              </p>
+                   <div class="highlight">
+                <pre id="__code_3"><span></span><button class="md-clipboard md-icon" title="&#1705;&#1662;&#1740; &#1705;&#1585;&#1583;&#1606;" data-clipboard-target="#__code_3 &gt; code"></button><code><span class="p">{</span><span class="w"></span>
+<span class="w">  </span><span class="nt">"update"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"NewMessage"</span><span class="p">,</span><span class="w"></span>
+<span class="w">      </span><span class="nt">"chat_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{chat_id}"</span><span class="p">,</span><span class="w"></span>
+<span class="w">      </span><span class="nt">"new_message"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"message_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{message_id}"</span><span class="p">,</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"custom text"</span><span class="p">,</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"time"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1643122902"</span><span class="p">,</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"is_edited"</span><span class="p">:</span><span class="w"> </span><span class="kc">false</span><span class="p">,</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"sender_type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"User"</span><span class="p">,</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"sender_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{sender_id}"</span><span class="p">,</span><span class="w"></span>
+<span class="w">          </span><span class="nt">"aux_data"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">              </span><span class="nt">"start_id"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w"></span>
+<span class="w">              </span><span class="nt">"button_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{button_id}"</span><span class="w"></span>
+<span class="w">          </span><span class="p">}</span><span class="w"></span>
+<span class="w">      </span><span class="p">}</span><span class="w"></span>
+<span class="w">  </span><span class="p">}</span><span class="w"></span>
+<span class="p">}</span><span class="w"></span>
+</code></pre>
+              </div>
+              <!-- <ul>
+                <li>
+                  <b>type : </b> &#1605;&#1740;&#8204;&#1578;&#1608;&#1575;&#1606;&#1583; <b> NewMessage </b>,
+                  <b> StartedBot </b>, <b>StoppedBot</b> &#1608;... &#1576;&#1575;&#1588;&#1583;.
+                </li>
+                <li><b>text : </b>&#1605;&#1578;&#1606; &#1583;&#1705;&#1605;&#1607;&#8204;&#1575;&#1740; &#1705;&#1607; &#1575;&#1585;&#1587;&#1575;&#1604; &#1588;&#1583;&#1607;.</li>
+                <li>
+                  <b>button_id : </b>&#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1575;&#1587;&#1578; &#1705;&#1607; &#1588;&#1605;&#1575; &#1576;&#1585;&#1575;&#1740; &#1583;&#1705;&#1605;&#1607; &#1605;&#1608;&#1585;&#1583; &#1606;&#1592;&#1585;
+                  &#1578;&#1606;&#1592;&#1740;&#1605; &#1705;&#1585;&#1583;&#1607;&#8204;&#1575;&#1740;&#1583;.
+                </li>
+                <li>
+                  <b>message_id : </b>&#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1740;&#1705;&#1578;&#1575; &#1705;&#1607; &#1576;&#1607; &#1662;&#1740;&#1575;&#1605; &#1578;&#1593;&#1604;&#1602; &#1605;&#1740;&#8204;&#1711;&#1740;&#1585;&#1583;.
+                </li>
+                <li>
+                  <b>chat_id : </b>&#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1740;&#1705;&#1578;&#1575; &#1705;&#1607; &#1576;&#1607; &#1605;&#1705;&#1575;&#1604;&#1605;&#1607;&#8204;&#1740; &#1576;&#1740;&#1606; &#1705;&#1575;&#1585;&#1576;&#1585; &#1608; &#1585;&#1576;&#1575;&#1578;
+                  &#1578;&#1593;&#1604;&#1602; &#1605;&#1740;&#8204;&#1711;&#1740;&#1585;&#1583;
+                  <b> (&#1588;&#1605;&#1575; &#1583;&#1585; &#1575;&#1583;&#1575;&#1605;&#1607; &#1576;&#1575;&#1740;&#1583; &#1575;&#1586; &#1575;&#1740;&#1606; &#1588;&#1606;&#1575;&#1587;&#1607; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1705;&#1606;&#1740;&#1583;.) </b>
+                </li>
+              </ul> -->
+              <p><br></p>
+              <h3 id="receiveinlinemessage">
+                <u>receiveInlineMessage</u><a class="headerlink" href="https://rubika.ir/botapi#receiveinlinemessage" title="Permanent link">&#182;</a>
+              </h3>
+              <p>
+         &#1607;&#1585;&#1711;&#1575;&#1607; &#1705;&#1575;&#1585;&#1576;&#1585; &#1585;&#1608;&#1740; <code>InlineKeypad</code> (&#1583;&#1705;&#1605;&#1607;&#8204;&#1607;&#1575;&#1740; &#1588;&#1740;&#1588;&#1607;&#8204;&#1575;&#1740; &#1586;&#1740;&#1585; &#1662;&#1740;&#1575;&#1605;&#8204;&#1607;&#1575;) &#1705;&#1604;&#1740;&#1705; &#1705;&#1606;&#1583;&#1548; &#1740;&#1705; &#1583;&#1585;&#1582;&#1608;&#1575;&#1587;&#1578; <code>POST</code> &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1605;&#1740;&#8204;&#1705;&#1606;&#1740;&#1583; &#1705;&#1607; &#1576;&#1583;&#1606;&#1607;&#8204;&#1740; &#1570;&#1606; &#1588;&#1575;&#1605;&#1604; &#1588;&#1740;&#1569; <code>POST</code> &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1605;&#1740;&#8204;&#1705;&#1606;&#1740;&#1583; &#1705;&#1607; &#1576;&#1583;&#1606;&#1607; (body) &#1570;&#1606; &#1588;&#1575;&#1605;&#1604; &#1588;&#1740;&#1569;  <code><a href="https://rubika.ir/botapi/models#inlinemessage">InlineMessage</a></code> &#1575;&#1587;&#1578;.
+
+              </p>
+              <p>
+                <br>
+                <i>&#1606;&#1605;&#1608;&#1606;&#1607; body :</i>
+              </p>
+     
+              <div class="highlight">
+                <pre id="__code_2"><span></span><button class="md-clipboard md-icon" title="&#1705;&#1662;&#1740; &#1705;&#1585;&#1583;&#1606;" data-clipboard-target="#__code_2 &gt; code"></button><code><span class="p">{</span><span class="w"></span>
+<span class="w">    </span><span class="nt">"inline_message"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"sender_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{sender_id}"</span><span class="p">,</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"text"</span><span class="p">:</span><span class="w"> </span><span class="s2">"custom text"</span><span class="p">,</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"location"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"aux_data"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"start_id"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span><span class="w"></span>
+<span class="w">            </span><span class="nt">"button_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{button_id}"</span><span class="w"></span>
+<span class="w">        </span><span class="p">},</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"message_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{message_id}"</span><span class="p">,</span><span class="w"></span>
+<span class="w">        </span><span class="nt">"chat_id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"{chat_id}"</span><span class="w"></span>
+<span class="w">    </span><span class="p">}</span><span class="w"></span>
+<span class="p">}</span><span class="w"></span>
+</code></pre>
+              </div>
+              <!-- <ul>
+                <li>
+                  <b>sender_id : </b> &#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1740;&#1705;&#1578;&#1575; &#1705;&#1607; &#1576;&#1607; &#1705;&#1575;&#1585;&#1576;&#1585; &#1578;&#1593;&#1604;&#1602; &#1605;&#1740;&#8204;&#1711;&#1740;&#1585;&#1583;.
+                </li>
+                <li><b>text : </b>&#1605;&#1578;&#1606; &#1583;&#1705;&#1605;&#1607;&#8204;&#1575;&#1740; &#1705;&#1607; &#1575;&#1585;&#1587;&#1575;&#1604; &#1588;&#1583;&#1607;.</li>
+                <li>
+                  <b>button_id : </b>&#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1705;&#1607; &#1588;&#1605;&#1575; &#1576;&#1585;&#1575;&#1740; &#1583;&#1705;&#1605;&#1607; &#1605;&#1608;&#1585;&#1583; &#1606;&#1592;&#1585; &#1578;&#1606;&#1592;&#1740;&#1605;
+                  &#1705;&#1585;&#1583;&#1607;&#8204;&#1575;&#1740;&#1583;.
+                </li>
+                <li>
+                  <b>message_id : </b>&#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1740;&#1705;&#1578;&#1575; &#1705;&#1607; &#1576;&#1607; &#1662;&#1740;&#1575;&#1605; &#1578;&#1593;&#1604;&#1602; &#1605;&#1740;&#8204;&#1711;&#1740;&#1585;&#1583;.
+                </li>
+                <li>
+                  <b>chat_id : </b>&#1588;&#1606;&#1575;&#1587;&#1607;&#8204;&#1575;&#1740; &#1740;&#1705;&#1578;&#1575; &#1705;&#1607; &#1576;&#1607; &#1605;&#1705;&#1575;&#1604;&#1605;&#1607;&#8204;&#1740; &#1576;&#1740;&#1606; &#1705;&#1575;&#1585;&#1576;&#1585; &#1608; &#1585;&#1576;&#1575;&#1578;
+                  &#1578;&#1593;&#1604;&#1602; &#1605;&#1740;&#8204;&#1711;&#1740;&#1585;&#1583;
+                  <b> (&#1588;&#1605;&#1575; &#1583;&#1585; &#1575;&#1583;&#1575;&#1605;&#1607; &#1576;&#1575;&#1740;&#1583; &#1575;&#1586; &#1575;&#1740;&#1606; &#1588;&#1606;&#1575;&#1587;&#1607; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1705;&#1606;&#1740;&#1583;.) </b>
+                </li>
+              </ul> -->
+
+              <p>
+                &#1576;&#1607;&#8204;&#1591;&#1608;&#1585; &#1705;&#1604;&#1740;&#1548; &#1575;&#1606;&#1578;&#1582;&#1575;&#1576; &#1576;&#1740;&#1606; &#1583;&#1608; &#1585;&#1608;&#1588; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583; &#1576;&#1607; &#1588;&#1585;&#1575;&#1740;&#1591; &#1586;&#1740;&#1585; &#1576;&#1587;&#1578;&#1711;&#1740; &#1583;&#1575;&#1585;&#1583;:
+              </p>
+              <ul>
+                <li style="list-style: circle;"> 
+                  &#1585;&#1608;&#1588; getUpdates
+                  <div>
+&#1605;&#1606;&#1575;&#1587;&#1576; &#1576;&#1585;&#1575;&#1740; &#1662;&#1585;&#1608;&#1688;&#1607;&#8204;&#1607;&#1575;&#1740; &#1587;&#1575;&#1583;&#1607;&#1548; &#1605;&#1581;&#1740;&#1591;&#8204;&#1607;&#1575;&#1740; &#1578;&#1608;&#1587;&#1593;&#1607; &#1740;&#1575; &#1586;&#1605;&#1575;&#1606;&#1740; &#1705;&#1607; &#1575;&#1605;&#1705;&#1575;&#1606; &#1585;&#1575;&#1607;&#8204;&#1575;&#1606;&#1583;&#1575;&#1586;&#1740; &#1587;&#1585;&#1608;&#1585; &#1593;&#1605;&#1608;&#1605;&#1740; &#1608; <code>HTTPS</code> &#1608;&#1580;&#1608;&#1583; &#1606;&#1583;&#1575;&#1585;&#1583;. &#1575;&#1740;&#1606; &#1585;&#1608;&#1588; &#1662;&#1740;&#1575;&#1583;&#1607;&#8204;&#1587;&#1575;&#1586;&#1740; &#1587;&#1575;&#1583;&#1607;&#8204;&#1578;&#1585;&#1740; &#1583;&#1575;&#1585;&#1583;&#1548; &#1575;&#1605;&#1575; &#1576;&#1607;&#8204;&#1583;&#1604;&#1740;&#1604; &#1605;&#1575;&#1607;&#1740;&#1578; &#1583;&#1608;&#1585;&#1607;&#8204;&#1575;&#1740; &#1583;&#1585;&#1582;&#1608;&#1575;&#1587;&#1578;&#8204;&#1607;&#1575;&#1548; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575; &#1576;&#1575; &#1578;&#1571;&#1582;&#1740;&#1585; &#1607;&#1605;&#1585;&#1575;&#1607; &#1575;&#1587;&#1578;.
+                  </div>
+                </li>
+                <li style="list-style: circle;"> 
+                  &#1585;&#1608;&#1588; &#1578;&#1593;&#1585;&#1740;&#1601; Endpoint
+                  <div>
+                    &#1605;&#1606;&#1575;&#1587;&#1576; &#1576;&#1585;&#1575;&#1740; &#1662;&#1585;&#1608;&#1688;&#1607;&#8204;&#1607;&#1575;&#1740; &#1662;&#1575;&#1740;&#1583;&#1575;&#1585; &#1608; &#1583;&#1585; &#1605;&#1602;&#1740;&#1575;&#1587; <code>production</code>&#1575;&#1587;&#1578;. &#1583;&#1585; &#1575;&#1740;&#1606; &#1585;&#1608;&#1588;&#1548; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575; &#1576;&#1607;&#8204;&#1589;&#1608;&#1585;&#1578; &#1570;&#1606;&#1740; &#1608; &#1576;&#1583;&#1608;&#1606; &#1578;&#1571;&#1582;&#1740;&#1585; &#1576;&#1607; &#1587;&#1585;&#1608;&#1585; &#1588;&#1605;&#1575; &#1575;&#1585;&#1587;&#1575;&#1604; &#1605;&#1740;&#8204;&#1588;&#1608;&#1606;&#1583;. &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; &#1575;&#1740;&#1606; &#1585;&#1608;&#1588; &#1605;&#1587;&#1578;&#1604;&#1586;&#1605; &#1583;&#1575;&#1588;&#1578;&#1606; &#1587;&#1585;&#1608;&#1585; &#1576;&#1575; &#1583;&#1575;&#1605;&#1606;&#1607; &#1593;&#1605;&#1608;&#1605;&#1740; &#1608; &#1662;&#1588;&#1578;&#1740;&#1576;&#1575;&#1606;&#1740; &#1575;&#1586; <code>SSL</code> &#1575;&#1587;&#1578;.
+                  </div>
+                </li>
+              </ul>
+              <div>
+                &#1583;&#1585; &#1605;&#1581;&#1740;&#1591;&#8204;&#1607;&#1575;&#1740; &#1593;&#1605;&#1604;&#1740;&#1575;&#1578;&#1740;&#1548; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586; <code>Webhook</code> &#1576;&#1607;&#8204;&#1583;&#1604;&#1740;&#1604; &#1705;&#1575;&#1585;&#1575;&#1740;&#1740; &#1576;&#1575;&#1604;&#1575;&#1578;&#1585; &#1608; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1576;&#1604;&#1575;&#1601;&#1575;&#1589;&#1604;&#1607; &#1585;&#1608;&#1740;&#1583;&#1575;&#1583;&#1607;&#1575; &#1578;&#1608;&#1589;&#1740;&#1607; &#1605;&#1740;&#8204;&#1588;&#1608;&#1583;.
+              </div>
+
+              <p>
+                &#1586;&#1605;&#1575;&#1606;&#1740; &#1705;&#1607; &#1588;&#1605;&#1575; &#1575;&#1586; &#1591;&#1585;&#1601; &#1576;&#1575;&#1578; &#1576;&#1607; &#1588;&#1705;&#1604; &#1576;&#1575;&#1604;&#1575; <code>Request</code> &#1585;&#1575; &#1583;&#1585;&#1740;&#1575;&#1601;&#1578; &#1608; &#1662;&#1585;&#1583;&#1575;&#1586;&#1588;
+                &#1705;&#1585;&#1583;&#1740;&#1583;&#1548; &#1605;&#1740;&#8204;&#1578;&#1608;&#1575;&#1606;&#1740;&#1583; &#1576;&#1575; &#1575;&#1587;&#1578;&#1601;&#1575;&#1583;&#1607; &#1575;&#1586;
+                <a href="https://rubika.ir/botapi/methods">&#1575;&#1740;&#1606; &#1605;&#1578;&#1583;&#8204;&#1607;&#1575;</a> &#1576;&#1607; &#1570;&#1606; &#1662;&#1575;&#1587;&#1582;
+                &#1583;&#1607;&#1740;&#1583;.
+              </p>
+            
+          </div>
+
+          <script>
+            var tabs = __md_get("__tabs");
+            if (Array.isArray(tabs))
+              e: for (var set of document.querySelectorAll(".tabbed-set")) {
+                var tab,
+                  labels = set.querySelector(".tabbed-labels");
+                for (tab of tabs)
+                  for (var label of labels.getElementsByTagName("label"))
+                    if (label.innerText.trim() === tab) {
+                      var input = document.getElementById(label.htmlFor);
+                      input.checked = !0;
+                      continue e;
+                    }
+              }
+          </script>
+        </article></div>
+      
+
+      <footer class="md-footer">
+        <nav class="md-footer__inner md-grid" aria-label="Footer">
+          <a href="https://rubika.ir/botapi/methods" class="md-footer__link md-footer__link--next" aria-label="&#1576;&#1593;&#1583;&#1740;: &#1605;&#1578;&#1583; &#1607;&#1575;" rel="next">
+            <div class="md-footer__title">
+              <div class="md-ellipsis">
+                <span class="md-footer__direction"> &#1576;&#1593;&#1583;&#1740; </span>
+                &#1605;&#1578;&#1583; &#1607;&#1575;
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24">
+                <path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z"></path>
+              </svg>
+            </div>
+          </a>
+        </nav>
+      </footer>
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+
+    <script id="__config" type="application/json">
+      {
+        "base": ".",
+        "features": ["search.suggest", "search.highlight", "content.tabs.link"],
+        "search": "assets/javascripts/workers/search.5bf1dace.min.js",
+        "translations": {
+          "clipboard.copied": "\u06a9\u067e\u06cc \u0634\u062f",
+          "clipboard.copy": "\u06a9\u067e\u06cc \u06a9\u0631\u062f\u0646",
+          "search.config.lang": "en",
+          "search.config.pipeline": " ",
+          "search.config.separator": "[\\s\\-]+",
+          "search.placeholder": "\u062c\u0633\u062a\u062c\u0648",
+          "search.result.more.one": "1 more on this page",
+          "search.result.more.other": "# more on this page",
+          "search.result.none": "\u0633\u0646\u062f\u06cc \u06cc\u0627\u0641\u062a \u0646\u0634\u062f",
+          "search.result.one": "1 \u0633\u0646\u062f \u06cc\u0627\u0641\u062a \u0634\u062f",
+          "search.result.other": "# \u0633\u0646\u062f \u06cc\u0627\u0641\u062a \u0634\u062f",
+          "search.result.placeholder": "\u0628\u0631\u0627\u06cc \u0634\u0631\u0648\u0639 \u062c\u0633\u062a\u062c\u0648 \u062a\u0627\u06cc\u067e \u06a9\u0646\u06cc\u062f",
+          "search.result.term.missing": "Missing",
+          "select.version.title": "Select version"
+        }
+      }
+    </script>
+
+    <script src="static/bot_api/bundle.37e9125f.min.js"></script>
+
+    <script src="static/bot_api/termynal.js"></script>
+    <script src="static/bot_api/custom.js"></script>
+  </main></div></body>
+</html>
